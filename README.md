@@ -62,6 +62,10 @@ AI assistance was used for literature searching, structure, language, code check
 
 Please cite the Zenodo release DOI once published. Until then, cite this repository and the report title, author and version.
 
+## Citation
+
+Version 1.0.0 is archived on Zenodo with DOI [10.5281/zenodo.25396999](https://doi.org/10.5281/zenodo.25396999). The all-versions DOI is [10.5281/zenodo.25396998](https://doi.org/10.5281/zenodo.25396998).
+
 ## Licences
 
 Code is licensed under the MIT licence in `LICENSE`. Report text by the author, data, generated results and original figures are licensed under CC BY 4.0 as described in `LICENSE-CONTENT.md`. The original thesis appendix is withheld from the public package pending third-party figure permissions; see `NOTICE.md`.
