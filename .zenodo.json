@@ -1,0 +1,30 @@
+{
+  "title": "Alternative Energy Pathways: A Quantitative Comparison for 100 kWh of Useful Energy at the Wheels",
+  "description": "A reproducible quantitative study based on the research carried out for a Cardiff University MSc thesis and extending that research by comparing nine energy carriers across ten passenger-car powertrain pathways for 100 kWh of useful energy at the wheels. The package contains the public modelling report, Python model, locked input data, generated results, figures, project notes and AI-use log. The complete original thesis appendix is withheld from the public package pending confirmation of redistribution permissions for third-party figures.",
+  "creators": [
+    {
+      "name": "Taparia, Ashutosh"
+    }
+  ],
+  "keywords": [
+    "alternative fuels",
+    "powertrain efficiency",
+    "hydrogen",
+    "HVO100",
+    "sustainable fuel",
+    "battery electric vehicle",
+    "tailpipe CO2"
+  ],
+  "upload_type": "publication",
+  "publication_type": "report",
+  "access_right": "open",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ashutoshtaparia/f1-projects/tree/main/05-fuel-mass-flow",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "license": "CC-BY-4.0"
+}

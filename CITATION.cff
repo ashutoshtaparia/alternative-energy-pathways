@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Alternative Energy Pathways: A Quantitative Comparison for 100 kWh of Useful Energy at the Wheels"
+type: software
+authors:
+  - family-names: Taparia
+    given-names: Ashutosh
+version: 1.0.0
+date-released: 2026-12-18
+repository-code: "https://github.com/ashutoshtaparia/alternative-energy-pathways"
+abstract: "A reproducible comparison of nine energy carriers across ten passenger-car powertrain pathways, normalised to 100 kWh of useful energy at the wheels, with storage mass, storage volume, input energy and tailpipe CO2 results."
+keywords:
+  - alternative fuels
+  - powertrain efficiency
+  - hydrogen
+  - HVO100
+  - sustainable fuel
+  - battery electric vehicle
+  - tailpipe CO2
+license: MIT
