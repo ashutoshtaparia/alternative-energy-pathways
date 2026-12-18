@@ -1,71 +1,69 @@
 # Alternative Energy Pathways
 
-A reproducible quantitative comparison of nine energy carriers across ten passenger-car powertrain pathways, normalised to **100 kWh of useful energy at the wheels**.
+I built this project to put numbers on a question from my Cardiff University MSc thesis, *Alternative Sources of Energy for Fossil Fuel Vehicles*. The thesis compared the options in words. This work goes back to that research and asks what each pathway needs to deliver **100 kWh of useful energy at the wheels**.
 
-This project is based on the research Ashutosh Taparia carried out for his Cardiff University MSc thesis, *Alternative Sources of Energy for Fossil Fuel Vehicles*, and extends that research with a later quantitative modelling study. The public report contains the new modelling study. The complete original thesis is withheld from the public package because it contains third-party figures whose redistribution permissions have not been confirmed. The modelling results were not part of the original MSc submission.
+The public report covers the modelling study. I have kept the complete original thesis out of this repository because some figures in it came from other sources and I have not confirmed permission to redistribute them. The modelling was done after the MSc, so it was not part of the original submission.
 
-## Pathways
+## What I compared
 
-Petrol E10, E85 ethanol flexifuel, biodiesel B100 (FAME), HVO100 renewable diesel, fossil diesel, CNG represented as a methane proxy, Formula 1 Advanced Sustainable petrol, hydrogen combustion, hydrogen fuel cell and battery electric.
+There are nine energy carriers and ten pathways: petrol E10, E85, biodiesel B100 (FAME), HVO100, fossil diesel, CNG using methane as the proxy, Formula 1 Advanced Sustainable petrol, hydrogen combustion, hydrogen fuel cell and battery electric.
 
-## Key findings
+## What came out
 
-- No pathway wins on every measure.
-- Diesel-family liquids are the most storage-compact in the central case.
-- HVO100 is the strongest drop-in liquid pathway within the stated boundary.
-- Formula 1 Advanced Sustainable petrol retains near-petrol storage with a modest penalty.
-- Hydrogen has low carrier mass but high storage volume.
-- Hydrogen fuel cell clearly outperforms hydrogen combustion.
-- Battery electric is the most efficient pathway but has by far the heaviest storage system.
-- CNG offers little tailpipe CO2 advantage over diesel once pathway efficiency is included.
+- Nothing wins across the board.
+- In the central case, the diesel-family liquids need the least storage volume.
+- HVO100 came out as the strongest drop-in liquid option within the limits of this model.
+- The Formula 1 sustainable petrol stays close to ordinary petrol on storage, with a small penalty.
+- Hydrogen is light to carry but takes a lot of room.
+- A fuel cell uses hydrogen much better than burning it in an engine.
+- Battery electric uses the least input energy, but the pack is far heavier than any fuel load here.
+- Once efficiency is included, CNG has very little tailpipe CO2 advantage over diesel in this comparison.
 
-## Run the model
+## Running it
 
 ```bash
 python model.py
 python figures.py
 ```
 
-On Windows, the Python launcher can also be used: `py model.py` and `py figures.py`.
+On Windows, `py model.py` and `py figures.py` work as well.
 
-The model first reproduces the validation case from [Project 5: Fuel Mass Flow and Powertrain Thermodynamics](https://github.com/ashutoshtaparia/f1-projects/tree/main/05-fuel-mass-flow), then runs the petrol hand check, central case, efficiency sensitivity and property sensitivity.
+`model.py` starts by reproducing my [Project 5 fuel mass flow case](https://github.com/ashutoshtaparia/f1-projects/tree/main/05-fuel-mass-flow). It then checks the petrol calculation by hand before running the central case and the sensitivity studies.
 
-## Repository structure
+## Files
 
 ```text
-model.py                 Main calculations and validation checks
-figures.py               Figure generation
-data/                    Locked model inputs
-results/                 Generated CSV results
-figures/                 Generated PNG figures
-notes/                   Project notes and AI-use log
-report/                  Public modelling report PDF
-CITATION.cff             Citation metadata
-.zenodo.json             Zenodo release metadata
+model.py                 Calculations and checks
+figures.py               Plots
+data/                    Input values used by the model
+results/                 CSV outputs
+figures/                 Plot images
+notes/                   Working notes and AI-use log
+report/                  Modelling report PDF
+CITATION.cff             Citation details
+.zenodo.json             Zenodo release details
 ```
 
-## Boundaries and limitations
+## Limits of the comparison
 
-- Efficiency means tank or battery to wheel for a typical passenger car in mixed driving.
-- Physical and fossil-accounted tailpipe CO2 are reported separately.
-- Fuel tank structural mass and volume are excluded; battery pack values include pack overheads.
-- Battery pack volumetric density is provisional.
-- The Formula 1 sustainable petrol physical CO2 factor is provisional.
-- Lifecycle emissions, electricity generation mix, methane leakage, NOx, particulates, cost and infrastructure are excluded.
-- Zero fossil-accounted tailpipe CO2 does not mean zero lifecycle emissions.
+Efficiency here means tank or battery to wheel for a typical passenger car in mixed driving. It is not peak engine efficiency.
 
-## AI-use disclosure
+I report physical tailpipe CO2 and fossil-accounted tailpipe CO2 separately. That matters for fuels such as E85, HVO100 and the Formula 1 sustainable petrol.
 
-AI assistance was used for literature searching, structure, language, code checking and document preparation. The author owns the question, data choices, analysis and claims. The detailed log is in `notes/ai-use-log.md`.
+Fuel tank walls are not included in the mass or volume figures. Battery values are for a complete pack, so that part of the comparison is not perfectly even. The battery pack volume and the physical CO2 factor for the Formula 1 fuel still need stronger primary sources, and both are marked as provisional in the report.
 
-## Citation
+This is not a lifecycle study. Fuel production, electricity generation, methane leakage, NOx, particulates, cost and infrastructure sit outside the boundary. A zero in the fossil-accounted tailpipe column does not mean zero emissions over the full life of the fuel.
 
-Please cite the Zenodo release DOI once published. Until then, cite this repository and the report title, author and version.
+## AI use
+
+I used AI help for literature searching, organising the work, language, checking code and preparing documents. The question, data choices, analysis and claims are mine to stand behind. The full log is in `notes/ai-use-log.md`.
 
 ## Citation
 
-Version 1.0.0 is archived on Zenodo with DOI [10.5281/zenodo.25396999](https://doi.org/10.5281/zenodo.25396999). The all-versions DOI is [10.5281/zenodo.25396998](https://doi.org/10.5281/zenodo.25396998).
+Version 1.0.0 is archived on Zenodo: [10.5281/zenodo.25396999](https://doi.org/10.5281/zenodo.25396999).
+
+The DOI for all versions is [10.5281/zenodo.25396998](https://doi.org/10.5281/zenodo.25396998).
 
 ## Licences
 
-Code is licensed under the MIT licence in `LICENSE`. Report text by the author, data, generated results and original figures are licensed under CC BY 4.0 as described in `LICENSE-CONTENT.md`. The original thesis appendix is withheld from the public package pending third-party figure permissions; see `NOTICE.md`.
+The code is under the MIT licence in `LICENSE`. My report text, data, results and original figures are under CC BY 4.0, as set out in `LICENSE-CONTENT.md`. Third-party material is not covered by either licence. See `NOTICE.md`.
