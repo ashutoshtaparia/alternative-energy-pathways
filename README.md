@@ -60,9 +60,7 @@ I used AI help for literature searching, organising the work, language, checking
 
 ## Citation
 
-Version 1.0.0 is archived on Zenodo: [10.5281/zenodo.25396999](https://doi.org/10.5281/zenodo.25396999).
-
-The DOI for all versions is [10.5281/zenodo.25396998](https://doi.org/10.5281/zenodo.25396998).
+Please cite the Zenodo record using DOI [10.5281/zenodo.25396998](https://doi.org/10.5281/zenodo.25396998), which always points to the latest version.
 
 ## Licences
 
