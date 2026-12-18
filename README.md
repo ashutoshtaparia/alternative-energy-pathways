@@ -26,7 +26,7 @@ python model.py
 python figures.py
 ```
 
-On Ash's Windows setup, use `py model.py` and `py figures.py`.
+On Windows, the Python launcher can also be used: `py model.py` and `py figures.py`.
 
 The model first reproduces the validation case from [Project 5: Fuel Mass Flow and Powertrain Thermodynamics](https://github.com/ashutoshtaparia/f1-projects/tree/main/05-fuel-mass-flow), then runs the petrol hand check, central case, efficiency sensitivity and property sensitivity.
 
