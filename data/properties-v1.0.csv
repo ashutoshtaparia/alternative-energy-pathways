@@ -1,0 +1,12 @@
+pathway,energy_carrier,lhv_mj_per_kg,lhv_low_mj_per_kg,lhv_high_mj_per_kg,stored_density_kg_per_l,stored_density_low_kg_per_l,stored_density_high_kg_per_l,energy_mj_per_l,physical_tailpipe_co2_g_per_mj,fossil_accounted_tailpipe_co2_g_per_mj,fossil_accounted_tailpipe_co2_high_g_per_mj,efficiency_low,efficiency_central,efficiency_high,efficiency_boundary,pack_specific_energy_wh_per_kg,pack_specific_energy_low_wh_per_kg,pack_specific_energy_high_wh_per_kg,pack_volumetric_density_wh_per_l,pack_volumetric_density_low_wh_per_l,pack_volumetric_density_high_wh_per_l,status,notes
+Petrol E10,petrol,43.4,,,0.745,,,32.4,69.3,69.3,,0.20,0.25,0.30,tank to wheel,,,,,,,locked,
+E85 ethanol flexifuel,ethanol blend,29.3,,,0.782,,,22.9,70.9,14.7,,0.20,0.25,0.30,tank to wheel,,,,,,,locked,Derived by 85/15 volume mixing
+Biodiesel B100 (FAME),biodiesel,37.8,,,0.880,,,33.3,75.7,0,,0.27,0.33,0.40,tank to wheel,,,,,,,locked,Physical factor derived from carbon content
+HVO100 renewable diesel,HVO,44.0,43.6,44.1,0.780,,,34.3,70.7,0,,0.27,0.33,0.40,tank to wheel,,,,,,,locked,Physical factor derived from carbon content
+Fossil diesel reference,diesel,42.9,,,0.835,,,35.8,74.1,74.1,,0.27,0.33,0.40,tank to wheel,,,,,,,locked,
+CNG (methane proxy) 200 bar 15C,methane,50.0,,,0.168,,,8.4,54.9,54.9,,0.20,0.25,0.30,tank to wheel,,,,,,,locked,IPCC natural gas factor 56.1 retained for sensitivity
+F1 Advanced Sustainable petrol,advanced sustainable petrol,39.5,38.0,41.0,0.753,0.720,0.785,29.7,69.3,0,0.7,0.20,0.25,0.30,tank to wheel road-car basis,,,,,,,locked with provisional physical CO2,Central values are FIA range midpoints
+Hydrogen combustion 700 bar,hydrogen,120.0,,,0.040,,,4.8,0,0,,0.23,0.26,0.29,tank to wheel,,,,,,,locked,WLTP whole-powertrain basis
+Hydrogen fuel cell 700 bar,hydrogen,120.0,,,0.040,,,4.8,0,0,,0.34,0.45,0.54,tank to wheel,,,,,,,locked,Calculated system range
+Battery electric grid view,electricity,,,,,,,,0,0,,,0.77,,grid to wheel,,,,,,,locked,Electricity required from grid
+Battery electric storage view,electricity,,,,,,,,0,0,,,0.85,,battery to wheel,180,160,200,300,250,350,locked with provisional pack volume,Pack volume range requires stronger primary source before publication
