@@ -55,7 +55,7 @@ Petrol E10 hand check:
 - `figures/figure-1-storage-volume.png`
 - `figures/figure-2-carrier-mass.png`
 - `figures/figure-3-tailpipe-co2.png`
-- Combined report PDF: Part I modelling follow-on and Part II complete original thesis
+- `report/alternative-energy-pathways-report.pdf`: public modelling report based on the MSc thesis research
 
 ## Interpretation
 
